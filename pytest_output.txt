@@ -1,0 +1,27 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-8.3.4, pluggy-1.6.0 -- C:\Users\Admin\Desktop\GoIT\AAD\AAD_HW4\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Admin\Desktop\GoIT\AAD\AAD_HW4
+plugins: anyio-4.14.2, langsmith-0.11.1
+collecting ... collected 18 items
+
+scr/test_graph_pe.py::test_route_after_replan_to_end_when_response_set PASSED [  5%]
+scr/test_graph_pe.py::test_route_after_replan_to_end_when_plan_empty PASSED [ 11%]
+scr/test_graph_pe.py::test_route_after_replan_to_executor_when_plan_remains PASSED [ 16%]
+scr/test_graph_pe.py::test_replanner_stops_at_max_iterations_without_llm_call PASSED [ 22%]
+scr/test_graph_pe.py::test_planner_falls_back_to_single_step_on_llm_failure PASSED [ 27%]
+scr/test_graph_pe.py::test_plan_execute_basic_cycle PASSED               [ 33%]
+scr/test_react.py::test_loop_detector_detects_repeats PASSED             [ 38%]
+scr/test_react.py::test_loop_detector_different_args_not_looping PASSED  [ 44%]
+scr/test_react.py::test_is_timed_out PASSED                              [ 50%]
+scr/test_react.py::test_trajectory_logger_save PASSED                    [ 55%]
+scr/test_react.py::test_max_steps_stops_graph_without_llm_call PASSED    [ 61%]
+scr/test_react.py::test_timeout_stops_graph_without_llm_call PASSED      [ 66%]
+scr/test_react.py::test_react_basic_cycle PASSED                         [ 72%]
+scr/test_tools.py::test_alarm PASSED                                     [ 77%]
+scr/test_tools.py::test_timer PASSED                                     [ 83%]
+scr/test_tools.py::test_reminder PASSED                                  [ 88%]
+scr/test_tools.py::test_phone_call PASSED                                [ 94%]
+scr/test_tools.py::test_search_knowledge PASSED                          [100%]
+
+============================= 18 passed in 8.54s ==============================
